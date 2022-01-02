@@ -1,4 +1,4 @@
-# Welcome to the mlsasrmncr-Website wiki! ✨
+# Welcome to the mlsasrmncr-Website wiki! ⭐
 
 ## How To Contribute?
 1. You can contribute in terms of Code
